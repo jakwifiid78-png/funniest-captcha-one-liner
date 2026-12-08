@@ -9,3 +9,10 @@ One line, in the voice of a CAPTCHA speaking to a human trying to prove they are
 `main.py` writes exactly that line to `/output/entry.txt` (122 characters, no trailing newline).
 
 Entry for [Funniest CAPTCHA One-Liner](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15) on make.fun.
+
+## Run
+
+```sh
+python3 main.py
+cat /output/entry.txt
+```
